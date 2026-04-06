@@ -1,0 +1,37 @@
+{
+  "app": {
+    "title": "InsLingo"
+  },
+  "welcome": "Domina tus finanzas, mejora tu vida",
+  "tagline": "Aprende educación financiera y seguros a través de lecciones interactivas gamificadas para cada etapa de tu vida.",
+  "roles": {
+    "individual": "Estudiante Individual",
+    "teacher": "Educador del Aula",
+    "student": "Estudiante"
+  },
+  "nav": {
+    "home": "Inicio",
+    "courses": "Cursos",
+    "games": "Juegos",
+    "leaderboard": "Clasificación",
+    "login": "Ingresar",
+    "logout": "Cerrar sesión"
+  },
+  "dashboard": {
+    "streak": "Racha",
+    "xp": "XP",
+    "continue": "Continuar",
+    "student_title": "Panel de Estudiante",
+    "teacher_title": "Portal de Profesor",
+    "assignments": "Tareas Asignadas",
+    "class_rank": "Rango de Clase",
+    "overview": "Resumen de la Clase",
+    "roster": "Lista de Alumnos",
+    "avg_completion": "Terminación Promedio",
+    "avg_score": "Puntaje Promedio"
+  },
+  "games": {
+    "wordle": "Adivina el término de seguros de hoy.",
+    "play": "Comenzar"
+  }
+}

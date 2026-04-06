@@ -1,0 +1,58 @@
+{
+  "auto-basics": {
+    "title": { "en": "Auto Insurance Basics", "es": "Básicos de Seguro de Coche" },
+    "trackId": "gig",
+    "steps": [
+      {
+        "type": "info",
+        "text": { 
+           "en": "Welcome to Auto Insurance 101. Let's start with the basics! A PREMIUM is the amount you pay (usually monthly or yearly) to keep your insurance policy active.", 
+           "es": "Bienvenido a Seguro de Auto 101. ¡Comencemos con lo básico! Una PRIMA es la cantidad que pagas (generalmente mensual o anual) para mantener activa tu póliza de seguro." 
+        }
+      },
+      {
+        "type": "info",
+        "text": { 
+           "en": "There are three main types of auto coverage: Liability (pays others if you are at fault), Collision (fixes your car if you hit something), and Comprehensive (fixes your car for non-collision events like hail or theft).", 
+           "es": "Hay tres tipos principales de cobertura: Responsabilidad (paga a otros si tienes la culpa), Colisión (arregla tu auto si chocas con algo) y Amplia (arregla tu auto por eventos sin colisión como daños por granizo o robo)." 
+        }
+      },
+      {
+        "type": "quiz",
+        "text": { 
+           "en": "If a tree branch falls on your parked car during a storm, which coverage pays for the repairs?", 
+           "es": "Si una rama de árbol cae sobre su auto estacionado durante una tormenta, ¿qué cobertura paga por las reparaciones?" 
+        },
+        "options": [
+          { "id": "a", "text": { "en": "Liability", "es": "Responsabilidad" }, "isCorrect": false },
+          { "id": "b", "text": { "en": "Collision", "es": "Colisión" }, "isCorrect": false },
+          { "id": "c", "text": { "en": "Comprehensive", "es": "Amplia" }, "isCorrect": true }
+        ]
+      }
+    ]
+  },
+  "renters-coverages": {
+    "title": { "en": "Renters Coverage 101", "es": "Cobertura de Inquilinos 101" },
+    "trackId": "grad",
+    "steps": [
+      {
+        "type": "info",
+        "text": { 
+           "en": "Renters insurance protects your personal property in a rented apartment or home. Your landlord's insurance covers the building, but NOT your stuff.", 
+           "es": "El seguro para inquilinos protege su propiedad personal en un apartamento o casa alquilados. El seguro de su arrendador cubre el edificio, pero NO sus cosas." 
+        }
+      },
+      {
+        "type": "quiz",
+        "text": { 
+           "en": "If your laptop is stolen from your apartment, will your landlord's insurance cover it?", 
+           "es": "Si le roban su computadora portátil de su apartamento, ¿el seguro de su arrendador lo cubrirá?" 
+        },
+        "options": [
+          { "id": "a", "text": { "en": "Yes, their policy covers everything inside the building.", "es": "Sí, su póliza cubre todo del edificio." }, "isCorrect": false },
+          { "id": "b", "text": { "en": "No, you need your own renters insurance policy to protect your personal belongings.", "es": "No, necesita su propia póliza para proteger sus pertenencias personales." }, "isCorrect": true }
+        ]
+      }
+    ]
+  }
+}

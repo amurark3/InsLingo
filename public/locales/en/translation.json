@@ -1,0 +1,37 @@
+{
+  "app": {
+    "title": "InsLingo"
+  },
+  "welcome": "Master Finances, Level Up Life",
+  "tagline": "Learn insurance and financial literacy through gamified, interactive lessons spanning your whole career.",
+  "roles": {
+    "individual": "Individual Learner",
+    "teacher": "Classroom Educator",
+    "student": "Student"
+  },
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "games": "Games",
+    "leaderboard": "Leaderboard",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "dashboard": {
+    "streak": "Day Streak",
+    "xp": "XP",
+    "continue": "Continue Learning",
+    "student_title": "Student Dashboard",
+    "teacher_title": "Teacher Portal",
+    "assignments": "Teacher Assignments",
+    "class_rank": "Class Rank",
+    "overview": "Class Overview",
+    "roster": "Student Roster",
+    "avg_completion": "Avg. Completion",
+    "avg_score": "Avg. Quiz Score"
+  },
+  "games": {
+    "wordle": "Guess today's insurance term.",
+    "play": "Start"
+  }
+}
